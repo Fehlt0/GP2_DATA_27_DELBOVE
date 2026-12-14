@@ -13,9 +13,11 @@ public class QuestionInspector : Editor
         SerializedProperty question = serializedObject.FindProperty("question");
         SerializedProperty answers = serializedObject.FindProperty("answers");
         SerializedProperty correctAnswerId = serializedObject.FindProperty("correctAnswerID");
+        SerializedProperty questionID = serializedObject.FindProperty("questionID");
         
         EditorGUILayout.PropertyField(question);
         EditorGUILayout.PropertyField(answers,true);
         EditorGUILayout.PropertyField(correctAnswerId);
+        EditorGUILayout.PropertyField(questionID);
     }
 }

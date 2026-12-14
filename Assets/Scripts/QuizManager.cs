@@ -1,14 +1,13 @@
 using System;
 using System.Collections;
 using System.Collections.Generic;
-using UnityEditor.PackageManager.Requests;
 using UnityEngine;
 using UnityEngine.UI;
 using Random = UnityEngine.Random;
 
 public class QuizManager : MonoBehaviour
 {
-    [SerializeField] private List<QuestionData> listQuestion;
+    public List<QuestionData> listQuestion;
     private QuestionData currentQuestion;
     
     [Header("UI Refs")] 
